@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MiraResto</title>
+    <link rel="stylesheet" href="bootstrap-5.0.0-dist/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="promo.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="bootstrap-5.0.0-dist/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+  </head>
+
+  <body
+    style="
+      font-family: &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
+    "
+  >
+    <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top shadow-lg"
+      style="background-color: rgba(210, 200, 182, 0.411)"
+    >
+      <div class="container-fluid mx-5">
+        <a class="navbar-brand" href="#">Matcha Shop</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="produk.html">Menu</a>
+            <a class="nav-link" href="index.html#section">Service</a>
+            <a class="nav-link active" href="#">Promo</a>
+            <a class="nav-link" href="keranjang.html">Keranjang</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- banner -->
+    <main>
+      <div class="container-fluid banner d-flex align-items-center">
+        <div class="container">
+          ;">
+          <h1 class="text-light text-center display-3" style="font-weight: 200">
+            Promo Sekarang
+          </h1>
+          <h2
+            class="mb-5 text-light text-center display-10"
+            style="font-weight: 80"
+          >
+            Pilih beberapa promo murah dengan harga terjangkau
+          </h2>
+        </div>
+      </div>
+    </main>
+    <!-- banner tutup  -->
+
+    <!-- kategori -->
+    <section
+      class="container-fluid py-5"
+      style="padding-top: 100px; scroll-margin-top: 70px"
+      id="promo-list"
+    >
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+            <div
+              class="btn btn-outline-warning w-100 fs-5 filter-btn active"
+              data-bs-target="semuaPromo"
+            >
+              Semua promo
+            </div>
+          </div>
+          <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+            <div
+              class="btn btn-outline-warning w-100 fs-5 filter-btn"
+              data-bs-target="promoDiskon"
+            >
+              Promo Diskon
+            </div>
+          </div>
+          <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+            <div
+              class="btn btn-outline-warning w-100 fs-5 filter-btn"
+              data-bs-target="promoBonus"
+            >
+              Promo Bonus
+            </div>
+          </div>
+        </div>
+        <!-- semuapromo -->
+        <div id="semuaPromo" class="promo-section">
+          <div class="row justify-content-center">
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/1d/73/c3/1d73c301a9a6c3d1b8a374f92fda1983.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Matcha Bliss Latte</h5>
+                  <p class="card-text">Minuman matcha creamy dengan susu segar!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/39/22/2c/39222cae47d07268215fd1751a0b6c6c.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Zen Matcha Float</h5>
+                  <p class="card-text">Matcha dingin dengan topping es krim vanilla!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/70/7d/51/707d51f16d91f352713737e69c11b886.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Sakura Matcha Dream</h5>
+                  <p class="card-text">Matcha latte dengan hint rasa sakura yang manis lembut!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/18/89/9e/18899e783251affcfe427d193db4a40a.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Choco Matcha Harmony</h5>
+                  <p class="card-text">Perpaduan matcha dan cokelat premium!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/1c/d8/3e/1cd83e87a1dfc5793a73372639fe65ed.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Berry Matcha Splash</h5>
+                  <p class="card-text">Matcha + stroberi segar, rasa manis-asam!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/b7/c8/eb/b7c8ebd170f6a45fc723fb975e1128d0.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Matcha Boba Serenity</h5>
+                  <p class="card-text">Matcha latte + boba kenyal!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/1a/d9/46/1ad946334ff62c5dadc2d7e13f6b7382.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title"> Matcha Cheesecake Cup</h5>
+                  <p class="card-text">Dessert matcha lembut dalam cup!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  herf="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                  data-lightbox="promo"
+                  data-litte="mochi matccha"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/62/67/af/6267af5841f2dbfe0692284bece1de05.jpg"
+                    class="card-img-top"
+                    alt="Promo 1"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">mochi matcha</h5>
+                  <p class="card-text">Promo menarik untuk mochi matcha!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- promo tutup -->
+
+        <!-- promodiskon -->
+        <div id="promoDiskon" class="promo-section" style="display: none">
+          <div class="row justify-content-center">
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Chocolate Mousse"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/4e/77/75/4e7775d548b5954bafe04b7c5ef8e190.jpg"
+                    class="card-img-top"
+                    alt="Chocolate Mousse"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Chocolate Mousse</h5>
+                  <p class="card-text">Diskon 20% setiap hari Senin!</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- batas 2 -->
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Caramel Latte"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/25/f5/41/25f541a907d570313521f0d1ce292ff1.jpg"
+                    class="card-img-top"
+                    alt="Caramel Latte"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Caramel Latte</h5>
+                  <p class="card-text">Diskon 15% untuk pembelian pertama.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- batas 3 -->
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Vanilla Cake"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/1c/23/ff/1c23ff8a59a466d9455feb356a431282.jpg"
+                    class="card-img-top"
+                    alt="Vanilla Cake"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Vanilla Cake</h5>
+                  <p class="card-text">Diskon 10% setiap weekend.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- batas 4 -->
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Matcha Latte"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/4b/27/f9/4b27f9856191d5d6dd1fca9861e58127.jpg"
+                    class="card-img-top"
+                    alt="Matcha Latte"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Matcha Latte</h5>
+                  <p class="card-text">Diskon 25% untuk member baru.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- promodiskon tutup -->
+
+        <!-- promobonus -->
+        <div id="promoBonus" class="promo-section" style="display: none">
+          <div class="row justify-content-center">
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Chocolate Mousse"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/91/3f/aa/913faa14a161da1dc12e9a6bae26123d.jpg"
+                    class="card-img-top"
+                    alt="Chocolate Mousse"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">ice cream matcha bassic</h5>
+                  <p class="card-text">Diskon 20% setiap hari Senin!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Vanilla Cake"
+                >
+                  <img
+                    src="https://i.pinimg.com/1200x/22/cc/2a/22cc2a22e91496331530519e95a10dfc.jpg"
+                    class="card-img-top"
+                    alt="Vanilla Cake"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">matcha cookie</h5>
+                  <p class="card-text">Diskon 10% untuk pembelian diatas Rp100.000.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Vanilla Cake"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/0a/ad/5f/0aad5f738c784da75a7454b2e871299e.jpg"
+                    class="card-img-top"
+                    alt="Vanilla Cake"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">Matcha muffins</h5>
+                  <p class="card-text">dapet 2 pcs gratis diatas Rp150.000.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+              <div class="card">
+                <a
+                  href="image/product/chocolate-mousse.jpg"
+                  data-lightbox="promo-diskon"
+                  data-title="Vanilla Cake"
+                >
+                  <img
+                    src="https://i.pinimg.com/736x/80/63/09/806309cf204c6516fa3fc05af87c1705.jpg"
+                    class="card-img-top"
+                    alt="Vanilla Cake"
+                  />
+                </a>
+                <div class="card-body">
+                  <h5 class="card-title">choco matcha</h5>
+                  <p class="card-text">Diskon 90% setiap weekend.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- promobonus tutup -->
+      </div>
+    </section>
+    <!-- kategori tutup -->
+
+    <!-- section -->
+    <div class="container-fluid py-5 produk-footer">
+      <h5 class="text-center text-light mb-5 display-6">Temui Kami</h5>
+      <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+        <a
+          href="https://facebook.com/username"
+          target="_blank"
+          class="social-icon"
+        >
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a
+          href="https://instagram.com/username"
+          target="_blank"
+          class="social-icon"
+        >
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a
+          href="https://twitter.com/username"
+          target="_blank"
+          class="social-icon"
+        >
+          <i class="bi bi-twitter-x"></i>
+        </a>
+        <a
+          href="https://youtube.com@username"
+          target="_blank"
+          class="social-icon"
+        >
+          <i class="bi bi-youtube"></i>
+        </a>
+      </div>
+      <h5 class="text-center text-light mb-1 display-6">Subscribe</h5>
+      <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="input-group">
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Ketikan Email"
+            />
+            <button class="btn btn-warning text-light">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- penutup subcribe -->
+
+    <!--pembuka section footer-->
+    <footer class="bg-dark text-light py-4" id="contact">
+      <div class="container">
+        <div class="row text-center text-md-start">
+          <div class="col-md-4 mb-3 mb-md-0">
+            <h5 class="fw-bold">Matcha Day</h5>
+            <p class="text-white-50 small">
+              Toko Matcha yang menjual banyak varian rasa
+            </p>
+          </div>
+
+          <div class="col-md-4 mb-3 mb-md-0">
+            <h6 class="fw-bold mb-3">Navigasi</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="index.html" class="text-white-50 text-decoration-none"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none">Menu</a>
+              </li>
+              <li>
+                <a
+                  href="index.html#promo"
+                  class="text-white-50 text-decoration-none"
+                  >Promo</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#contact"
+                  class="text-white-50 text-decoration-none"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6 class="fw-bold mb-3">Kontak</h6>
+            <ul class="list-unstyled text-white-50 small">
+              <li class="mb-1">
+                <i class="bi bi-geo-alt-fill me-2"></i>Jl. Mawar No. 122,
+                Mojokerto
+              </li>
+              <li class="mb-1">
+                <i class="bi bi-telephone-fill me-2"></i>+62 815 151 9506
+              </li>
+              <li>
+                <i class="bi bi-envelope-fill me-2"></i
+                >MatchaDayFamilly@email.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3" />
+        <p class="text-center text-white-50 small mb-0">
+          &copy; 2025 Matcha Shop. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- tutup footer -->
+    <script>
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const sectionIds = ["semuaPromo", "promoDiskon", "promoBonus"];
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = btn.getAttribute("data-bs-target").replace("#", "");
+
+          filterButtons.forEach(function (b) {
+            b.classList.remove("active");
+          });
+          btn.classList.add("active");
+
+          sectionIds.forEach(function (id) {
+            var el = document.getElementById(id);
+            if (id === target) {
+              el.style.display = "block";
+
+              el.classList.remove("promo-section");
+              void el.offsetWidth;
+              el.classList.add("promo-section");
+            } else {
+              el.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
